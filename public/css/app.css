@@ -1,0 +1,16 @@
+body{
+    background-color: #fcfaf5;
+    color:#5a4a42;
+    font-family: Arial,sans-serif;
+    max-width:800px;
+    margin:40px auto;
+    padding: 0 20px;
+}
+.post-card{
+background-color: #ffffff;
+padding:20px;
+margin-bottom:15px;
+border-radius:12px;
+border:1px solid #efe8e0;
+box-shadow:  0 2px 5px rgba(0,0,0,0.05);
+}
