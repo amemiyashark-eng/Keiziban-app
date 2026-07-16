@@ -26,6 +26,7 @@ class PostController extends Controller
         $request->validate([
             'message'=> 'required',
         ]);
+        
         $post = new Post();
         $post->name = session('name');
         $post->room_id = session('room_id');
